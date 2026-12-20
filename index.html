@@ -3,134 +3,239 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sena Nur Karalı · Özgeçmiş</title>
+  <title>Sena Nur Karalı · Kişisel Site</title>
+  <meta name="description" content="Sena Nur Karalı · İstanbul Sabahattin Zaim Üniversitesi Sosyal Hizmet öğrencisi.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,400&family=Caveat:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="ortak/temel.css">
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="topbar">
-    <span class="hand">Sena Nur Karalı · Özgeçmiş</span>
-    <button onclick="window.print()">PDF olarak indir ↓</button>
+<body class="giris-acik">
+  <!-- Giriş: kalem "benim hayatım" yazar, sonra sayfa yukarı kalkar. Dokununca geçilir. -->
+  <div class="giris" aria-hidden="true">
+    <div class="giris-ic">
+      <div class="yazi">
+        <span class="yazi-metin">benim hayatım</span>
+        <span class="kalem">
+          <svg viewBox="0 0 20 100" preserveAspectRatio="none">
+            <rect x="4" y="0" width="12" height="12" rx="3" fill="#f4b6c4"/>
+            <rect x="15" y="5" width="2.5" height="28" rx="1" fill="#d99aab"/>
+            <rect x="4" y="10" width="12" height="50" fill="#6a7fc1"/>
+            <rect x="6" y="12" width="2" height="46" fill="#fff" opacity=".35"/>
+            <rect x="4" y="58" width="12" height="13" fill="#5468a8"/>
+            <path d="M4 71 L16 71 L11.2 95 L8.8 95 Z" fill="#d7dcea"/>
+            <path d="M8.8 95 L11.2 95 L10 100 Z" fill="#3b3b5c"/>
+          </svg>
+        </span>
+        <svg class="alt-cizgi" viewBox="0 0 200 20" preserveAspectRatio="none"><path d="M4 13 C 50 4, 120 18, 196 7"/></svg>
+      </div>
+      <p class="giris-ad">Sena Nur Karalı · Sosyal Hizmet</p>
+    </div>
+    <span class="giris-gec">geçmek için dokun</span>
   </div>
+  <!-- ÜST MENÜ -->
+  <header class="top">
+    <div class="top-inner">
+      <a href="#" class="logo" aria-label="Başa dön">SNK</a>
+      <nav class="menu" aria-label="Sayfa bölümleri">
+        <a href="#neden">Neden Sosyal Hizmet?</a>
+        <a href="#okul">Okul Hayatım</a>
+        <a href="#saha">Saha</a>
+        <a href="#projeler">Projeler</a>
+        <a href="#yetenekler">Yetenekler</a>
+        <a href="#hedefler">Hedefler</a>
+        <a href="#ulas">Ulaş</a>
+      </nav>
+      <a href="cv/index.html" class="cv-btn">CV</a>
+      <button class="burger" type="button" aria-label="Menüyü aç" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
 
-  <div class="notebook">
-    <div class="spiral" aria-hidden="true"></div>
-
-    <div class="page">
-      <!-- BAŞLIK -->
-      <header class="head">
-        <div class="photo-wrap">
-          <span class="clip" aria-hidden="true"></span>
-          <!-- Fotoğraf için: aşağıdaki div yerine <img src="foto.jpg" alt="Sena Nur Karalı"> koy -->
+  <main>
+    <!-- GİRİŞ -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-photo">
+          <!-- Fotoğraf için: aşağıdaki div yerine <img class="photo" src="foto.jpg" alt="Sena Nur Karalı"> koy -->
           <div class="photo">SK</div>
+          <span class="photo-note">İZÜ · Sosyal Hizmet</span>
         </div>
-        <div>
-          <p class="hand date-line">özgeçmiş · <span id="yil"></span></p>
-          <h1><mark>Sena Nur Karalı</mark></h1>
-          <p class="role">Sosyal Hizmet Öğrencisi · İstanbul Sabahattin Zaim Üniversitesi</p>
-          <ul class="contact">
-            <!-- DÜZENLE: gerçek bilgilerle değiştir -->
-            <li><a href="mailto:senakrl2423@gmail.com">senakrl2423@gmail.com</a></li>
-            <li>+90 5XX XXX XX XX</li>
-            <li>İstanbul</li>
-            <li><a href="https://linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/...</a></li>
+        <div class="hero-text">
+          <p class="kicker">Sosyal Hizmet Öğrencisi · İstanbul Sabahattin Zaim Üniversitesi</p>
+          <h1>Sena Nur Karalı</h1>
+          <p class="motto">Dinlemek, anlamak, güçlendirmek.</p>
+          <p class="intro">İnsanların hayatına dokunan bir meslek için yola çıktım. Bu sitede okul hayatımı, sahadaki çalışmalarımı, projelerimi ve hedeflerimi bulabilirsiniz.</p>
+          <ul class="values">
+            <li>Empati</li><li>Saygı</li><li>Gizlilik</li><li>Sosyal adalet</li>
           </ul>
         </div>
-      </header>
+      </div>
+    </section>
 
-      <div class="layout">
-        <!-- ANA YAZI -->
-        <main class="main">
-          <section>
-            <h2><span class="hl pink">Hakkımda</span></h2>
-            <p>İstanbul Sabahattin Zaim Üniversitesi'nde Sosyal Hizmet okuyorum. Her insanın hikâyesinin <u>dinlenmeye değer</u> olduğuna ve doğru destekle herkesin kendi gücünü bulabileceğine inanıyorum.</p>
-            <p>Çocuklara, kadınlara, yaşlılara ve engelli bireylere destek olmak, hak savunuculuğu yapmak en büyük motivasyonum. Sabırlı, güler yüzlü ve sorumluluk sahibi biriyim.</p>
-          </section>
+    <!-- NEDEN SOSYAL HİZMET -->
+    <section class="sec" id="neden">
+      <div class="container narrow">
+        <div class="sec-title"><p class="eyebrow">hikâyem</p><h2>Neden Sosyal Hizmet?</h2></div>
+        <div class="why fade">
+          <!-- DÜZENLE: kendi hikâyesiyle değiştirilebilir -->
+          <p>Küçüklüğümden beri çevremdeki insanların dertlerini dinlemek, onlara bir çıkış yolu bulmak için uğraşmak bana iyi geliyordu. Sosyal hizmetle tanıştığımda, bu isteğin bir mesleğe, bilgiye ve yönteme dönüşebileceğini fark ettim.</p>
+          <p>Bugün sosyal hizmeti yalnızca bir bölüm olarak değil, hayata bir bakış açısı olarak görüyorum. Çocukların, kadınların, yaşlıların ve engelli bireylerin haklarına sahip çıkmak, onların kendi güçlerini fark etmelerine eşlik etmek istiyorum.</p>
+          <blockquote>“Bir insana yardım etmek dünyayı değiştirmeyebilir; ama o insanın dünyasını değiştirebilir.”</blockquote>
+        </div>
+      </div>
+    </section>
 
-          <section>
-            <h2><span class="hl blue">Eğitim</span></h2>
-            <div class="entry">
-              <h3>Sosyal Hizmet · Lisans <small>2025 – devam</small></h3>
-              <p class="place">İstanbul Sabahattin Zaim Üniversitesi · 2. sınıf</p>
-              <p>Bu dönemki dersler: Mülakat Teknikleri, Sosyal Hizmet Kurumlarında Yönetim, İnsan Davranışı ve Sosyal Çevre, Hukukun Temel Kavramları, İktisada Giriş</p>
-            </div>
-            <div class="entry">
-              <h3>Lise <small>Mezuniyet: 2024</small></h3>
-              <p class="place">Özel Bağcılar Güneşli Birikim Okulları · İstanbul</p>
-            </div>
-          </section>
+    <!-- OKUL HAYATIM -->
+    <section class="sec" id="okul">
+      <div class="container">
+        <div class="sec-title"><p class="eyebrow">eğitim</p><h2>Okul Hayatım</h2></div>
+        <div class="school-grid">
+          <div class="uni fade">
+            <span class="uni-mark">İZÜ</span>
+            <h3>İstanbul Sabahattin Zaim Üniversitesi</h3>
+            <p>Sosyal Hizmet Bölümü · Lisans</p>
+            <dl>
+              <div><dt>Sınıf</dt><dd>2. sınıf</dd></div>
+              <div><dt>Başlangıç</dt><dd>2025</dd></div>
+            </dl>
+            <p class="small">Lise: Özel Bağcılar Güneşli Birikim Okulları · 2024 mezunu</p>
+          </div>
+          <div class="courses fade">
+            <h3 class="mini">Aldığım dersler <span>(tıklayıp aç)</span></h3>
+            <details open>
+              <summary>Bu dönem · 2. sınıf</summary>
+              <div class="chips"><span>Mülakat Teknikleri</span><span>Sosyal Hizmet Kurumlarında Yönetim</span><span>İnsan Davranışı ve Sosyal Çevre: Bebeklik, Çocukluk ve Ergenlik</span><span>Hukukun Temel Kavramları</span><span>İktisada Giriş</span><span>Devlet ve Ekonomi</span><span>Bilgisayar Okuryazarlığı</span></div>
+            </details>
+            <details>
+              <summary>1. sınıf</summary>
+              <div class="chips"><span>Sosyal Hizmete Giriş</span><span>İnsan Davranışı ve Sosyal Çevre</span><span>Sosyoloji</span><span>Psikoloji</span></div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
 
-          <section>
-            <h2><span class="hl green">Deneyim & Gönüllülük</span></h2>
-            <div class="entry">
-              <h3>Gönüllü <small>2026 – devam</small></h3>
-              <p class="place">Kızılay</p>
-              <p>Çocuklara yönelik etkinliklerde görev aldım, sosyal yardım çalışmalarında ekibe destek verdim.</p>
-            </div>
-            <div class="entry">
-              <h3>Topluluk Üyesi <small>2026 – devam</small></h3>
-              <p class="place">LÖSEV</p>
-              <p>Seminer, sunum ve farkındalık etkinliklerinin duyurulmasına katkı sağlıyorum.</p>
-            </div>
-          </section>
+    <!-- SAHA & GÖNÜLLÜLÜK -->
+    <section class="sec" id="saha">
+      <div class="container">
+        <div class="sec-title"><p class="eyebrow">deneyim</p><h2>Saha &amp; Gönüllülük</h2></div>
+        <div class="exp-grid">
+          <article class="exp fade">
+            <span class="exp-ico">❀</span>
+            <p class="exp-date">2026 – devam</p>
+            <h3>Gönüllü</h3>
+            <p class="exp-place">Kızılay</p>
+            <p>Çocuklara yönelik etkinliklerde ve ihtiyaç sahibi ailelere ulaşan yardım çalışmalarında görev alıyorum.</p>
+          </article>
+          <article class="exp fade">
+            <span class="exp-ico">✦</span>
+            <p class="exp-date">2026 – devam</p>
+            <h3>Topluluk Üyesi</h3>
+            <p class="exp-place">LÖSEV</p>
+            <p>Seminer, sunum ve farkındalık etkinliklerinin duyurulmasına katkı sağlıyorum.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-          <section>
-            <h2><span class="hl lilac">Akademik Projeler & Ödevler</span></h2>
-            <div class="entry">
-              <h3>Vaka Analizi <small>20XX</small></h3>
-              <p class="place">Aile ile Sosyal Hizmet dersi</p>
-              <p>Bir aile vakasında değerlendirilmiş müdahale planına göz attım.</p>
-            </div>
-            <div class="entry">
-              <h3>Kurum Ziyareti & Gözlem Raporu <small>20XX</small></h3>
-              <p class="place">Sosyal Hizmet Kurumlarında Yönetim dersi</p>
-              <p>Bir sosyal hizmet kurumunun işleyişini ve hizmet modelini inceleyerek gözlem raporu hazırladım.</p>
-            </div>
-            <div class="entry">
-              <h3>Bireysel Sunum <small>20XX</small></h3>
-              <p class="place">İnsan Davranışı ve Sosyal Çevre dersi</p>
-              <p>Bir bebeğin 1 yaşındaki gelişimini inceledim ve bunu sınıf içerisinde sundum.</p>
-            </div>
-          </section>
+    <!-- PROJELER -->
+    <section class="sec" id="projeler">
+      <div class="container">
+        <div class="sec-title"><p class="eyebrow">ödevler ve çalışmalar</p><h2>Projelerim</h2></div>
+        <div class="proj-grid">
+          <article class="proj fade">
+            <span class="course">Aile ile Sosyal Hizmet</span>
+            <h3>Vaka Analizi</h3>
+            <p>Bir aile vakasında değerlendirilmiş müdahale planına göz attım.</p>
+            <p class="learned"><b>Ne öğrendim?</b> Bir sorunu, kişinin çevresiyle birlikte ele almayı.</p>
+          </article>
+          <article class="proj fade">
+            <span class="course">Sosyal Hizmet Kurumlarında Yönetim</span>
+            <h3>Kurum Gözlem Raporu</h3>
+            <p>Bir sosyal hizmet kurumunu ziyaret ederek işleyişini ve sunduğu hizmetleri raporladım.</p>
+            <p class="learned"><b>Ne öğrendim?</b> Kuramın sahada nasıl uygulandığını.</p>
+          </article>
+          <article class="proj fade">
+            <span class="course">İnsan Davranışı ve Sosyal Çevre</span>
+            <h3>Bireysel Sunum</h3>
+            <p>Bir bebeğin 1 yaşındaki gelişimini inceledim ve bunu sınıf içerisinde sundum.</p>
+            <p class="learned"><b>Ne öğrendim?</b> Bireysel bir şekilde gözlem yapmayı ve bunu sunmayı.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
-        </main>
+    <!-- YETENEKLER -->
+    <section class="sec" id="yetenekler">
+      <div class="container">
+        <div class="sec-title"><p class="eyebrow">neler yapabilirim</p><h2>Yeteneklerim</h2></div>
+        <div class="skill-grid">
+          <div class="box fade">
+            <h3>Mesleki</h3>
+            <div class="meter"><span>Empatik iletişim</span><i style="--v:95%"></i></div>
+            <div class="meter"><span>Aktif dinleme</span><i style="--v:95%"></i></div>
+            <div class="meter"><span>Mülakat teknikleri</span><i style="--v:80%"></i></div>
+            <div class="meter"><span>Grup çalışması</span><i style="--v:85%"></i></div>
+          </div>
+          <div class="box fade">
+            <h3>Kişisel ve dijital</h3>
+            <div class="chips"><span>Sorumluluk</span><span>Sabır</span><span>Zaman yönetimi</span><span>Problem çözme</span><span>MS Office</span><span>Canva</span></div>
+            <h3 class="gap">Diller</h3>
+            <div class="langs"><p><b>Türkçe</b> ana dil</p><p><b>İngilizce</b> B1</p></div>
+          </div>
+          <div class="box fade">
+            <h3>Okulun dışında</h3>
+            <ul class="hobbies"><li>Kitap okumak</li><li>Müzik dinlemek ve söylemek</li><li>Doğa yürüyüşü</li><li>Voleybol oynamak</li></ul>
+          </div>
+        </div>
+      </div>
+    </section>
 
-        <!-- POST-IT'LER -->
-        <aside class="notes">
-          <div class="postit yellow">
-            <h2>Mesleki Beceriler</h2>
-            <ul class="stars">
-              <li>Empatik iletişim <i>●●●●●</i></li>
-              <li>Aktif dinleme <i>●●●●●</i></li>
-              <li>Mülakat teknikleri <i>●●●●○</i></li>
-              <li>Grup çalışması <i>●●●●○</i></li>
+    <!-- HEDEFLER -->
+    <section class="sec" id="hedefler">
+      <div class="container narrow">
+        <div class="sec-title"><p class="eyebrow">yarın</p><h2>Hedeflerim</h2></div>
+        <ol class="goals">
+          <li class="fade"><span class="when">Kısa vadede</span><h3>Saha uygulaması</h3><p>Bir kamu kurumunda ya da sivil toplum kuruluşunda saha uygulamamı yaparak deneyim kazanmak.</p></li>
+          <li class="fade"><span class="when">Orta vadede</span><h3>Uzmanlaşma alanı</h3><p>Çocuk ve aile refahı alanında kendimi geliştirmek, ilgili eğitim ve sertifikalara katılmak.</p></li>
+          <li class="fade"><span class="when">Uzun vadede</span><h3>Fark yaratan bir sosyal hizmet uzmanı</h3><p>Hak temelli ve insanı merkeze alan çalışmalarla topluma kalıcı katkı sunmak.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- BANA ULAŞ -->
+    <section class="sec" id="ulas">
+      <div class="container">
+        <div class="sec-title"><p class="eyebrow">iletişim</p><h2>Bana Ulaş</h2></div>
+        <div class="contact-grid">
+          <div class="contact-info fade">
+            <p>Saha uygulaması, proje ya da gönüllü çalışmalar hakkında konuşmak isterseniz yazmanız yeterli.</p>
+            <!-- DÜZENLE: gerçek bilgilerle değiştir (formdaki data-to dahil) -->
+            <ul>
+              <li><b>E-posta</b><a href="mailto:senakrl2423@gmail.com">senakrl2423@gmail.com</a></li>
+              <li><b>LinkedIn</b><a href="https://linkedin.com/" target="_blank" rel="noopener">linkedin.com/in/...</a></li>
+              <li><b>Instagram</b><a href="https://instagram.com/senakl_3" target="_blank" rel="noopener">@senakl_3</a></li>
             </ul>
           </div>
-          <div class="postit pink">
-            <h2>Kişisel &amp; Dijital</h2>
-            <p>takım çalışması · sorumluluk · sabır · zaman yönetimi · MS Office · Canva</p>
-          </div>
-          <div class="postit blue">
-            <h2>Diller</h2>
-            <p>Türkçe <b>ana dil</b><br>İngilizce <b>B1</b></p>
-          </div>
-          <div class="postit green">
-            <h2>İlgi Alanları</h2>
-            <p>çocuk ve aile<br>kadın çalışmaları<br>yaşlı ve engelli hizmetleri<br>topluluk çalışması</p>
-          </div>
-          <div class="postit lilac">
-            <h2>Hobiler</h2>
-            <p>kitap okumak · müzik dinlemek ve söylemek · doğa yürüyüşü · voleybol oynamak</p>
-          </div>
-        </aside>
+          <form class="mail-form fade" data-to="senakrl2423@gmail.com">
+            <label>Adınız<input name="ad" type="text" placeholder="Adınız soyadınız"></label>
+            <label>Mesajınız<textarea name="mesaj" rows="4" placeholder="Merhaba Sena, ..." required></textarea></label>
+            <button type="submit" class="btn">Mesajı gönder</button>
+            <p class="form-note">Gönder'e basınca e-posta uygulamanız mesaj hazır şekilde açılır.</p>
+          </form>
+        </div>
       </div>
+    </section>
+  </main>
 
-      <p class="doodle hand">“Bir insana yardım etmek, o insanın dünyasını değiştirebilir.”</p>
+  <footer class="foot">
+    <div class="container foot-inner">
+      <span>© <span data-yil></span> Sena Nur Karalı · Sosyal Hizmet</span>
+      <a href="#">Başa dön</a>
     </div>
-  </div>
+  </footer>
 
-  <script>document.getElementById("yil").textContent = new Date().getFullYear();</script>
+  <script src="ortak/site.js"></script>
 </body>
 </html>
