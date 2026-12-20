@@ -1,0 +1,130 @@
+/* CV · Defter (sade): noktalı ajanda arka planı, beyaz sayfa, serif başlıklar */
+:root {
+  --desk: #f6efe9;
+  --paper: #fffdf8;
+  --line: #e7e0da;
+  --ink: #2f2a33;
+  --muted: #7a7079;
+  --accent: #b8637f;     /* pembe */
+  --navy: #4f62a0;       /* tükenmez kalem mavisi */
+  --yellow: #fff1a8;
+  --pink: #ffd3df;
+  --blue: #d4e8ff;
+  --green: #d6f0d8;
+  --lilac: #e6dcff;
+  --margin: #f4b6c4;
+  --soft: #f3ece9;
+  --tab1: #e9c9d1;
+  --tab2: #c9d3e6;
+  --tab3: #d5e0cf;
+  --lh: 1.65;
+  --font: "DM Sans", system-ui, sans-serif;
+  --serif: "Fraunces", Georgia, serif;
+  --hand: "Caveat", cursive;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh; color: var(--ink); font-family: var(--font); font-size: 15px; line-height: var(--lh);
+  background: radial-gradient(circle, #ddd4cc 1px, transparent 1.3px) 0 0 / 22px 22px, var(--desk);
+  padding-bottom: 40px;
+}
+a { color: var(--navy); text-decoration: none; }
+.hand { font-family: var(--serif); font-style: italic; }
+
+.topbar { max-width: 1000px; margin: 0 auto; padding: 18px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+.topbar .hand { font-size: 1.1rem; color: var(--navy); }
+.topbar button {
+  font-family: var(--font); font-weight: 700; color: var(--ink); background: var(--yellow);
+  border: 0; border-radius: 8px; padding: 9px 16px; cursor: pointer;
+}
+
+/* Sayfa */
+.notebook { position: relative; max-width: 1000px; margin: 0 auto; padding: 0 20px; }
+.spiral { display: none; }
+.page {
+  position: relative; background-color: var(--paper);
+  background-image: linear-gradient(90deg, transparent 26px, var(--margin) 26px, var(--margin) 28px, transparent 28px), repeating-linear-gradient(transparent 0 31px, #e3ecf5 31px 32px); border: 1px solid var(--line); border-top: 0;
+  border-radius: 10px; padding: 44px 48px 44px 64px;
+  box-shadow: 0 24px 50px -30px rgba(47, 42, 51, .45);
+}
+
+/* Başlık */
+.head { display: flex; gap: 30px; align-items: center; padding-bottom: 26px; margin-bottom: 28px; border-bottom: 1px solid var(--line); }
+.photo-wrap { position: relative; flex: none; }
+.photo, .photo-wrap img {
+  width: 124px; height: 148px; border: 6px solid #fff; border-radius: 4px; box-shadow: 0 10px 20px -12px rgba(47, 42, 51, .5);
+  background: linear-gradient(135deg, var(--pink), var(--lilac));
+  display: grid; place-items: center; font-family: var(--serif); font-weight: 600; font-size: 2.3rem; color: var(--accent); object-fit: cover;
+}
+.clip {
+  position: absolute; top: -14px; left: 50%; width: 20px; height: 42px; transform: translateX(-50%);
+  border: 3px solid #a9a1a6; border-radius: 12px; border-bottom-color: transparent;
+}
+.date-line { font-family: var(--font); font-style: normal; font-size: .75rem; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); }
+h1 { font-family: var(--serif); font-size: clamp(2rem, 5vw, 2.8rem); font-weight: 600; line-height: 1.15; margin: 6px 0 4px; letter-spacing: -.01em; }
+mark { background: none; color: inherit; }
+.role { color: var(--muted); font-weight: 500; }
+.contact { list-style: none; display: flex; flex-wrap: wrap; gap: 2px 18px; font-size: .9rem; margin-top: 8px; color: var(--muted); }
+
+/* Düzen */
+.layout { display: grid; grid-template-columns: 1fr 270px; gap: 40px; }
+.main section + section { margin-top: 26px; }
+h2 { font-family: var(--serif); font-size: 1.3rem; font-weight: 600; color: var(--ink); margin-bottom: 10px; display: flex; align-items: center; gap: 12px; }
+.main h2::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+.hl { padding: 0 6px; }
+.hl.pink { background: linear-gradient(transparent 55%, var(--pink) 55%); }
+.hl.blue { background: linear-gradient(transparent 55%, var(--blue) 55%); }
+.hl.green { background: linear-gradient(transparent 55%, var(--green) 55%); }
+.hl.yellow { background: linear-gradient(transparent 55%, var(--yellow) 55%); }
+.hl.lilac { background: linear-gradient(transparent 55%, var(--lilac) 55%); }
+.main p { margin: 0; }
+u { text-decoration-color: var(--tab1); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.entry h3 { font-size: 1rem; font-weight: 700; display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.entry h3 small { font-family: var(--font); font-size: .85rem; font-weight: 500; color: var(--muted); }
+.place { color: var(--accent); font-weight: 600; font-size: .9rem; }
+.entry + .entry { margin-top: 16px; }
+.todo { list-style: none; }
+.todo li { padding: 3px 0; }
+.todo li::before { content: "○ "; color: var(--muted); }
+.todo li.done::before { content: "● "; color: var(--accent); font-size: .8em; }
+.todo small { font-size: .85rem; color: var(--muted); margin-left: 6px; }
+
+/* Yan sütun kartları */
+.notes { display: flex; flex-direction: column; gap: 16px; }
+.postit { padding: 18px 20px; line-height: 1.6; border-radius: 6px; box-shadow: 0 10px 18px -12px rgba(0, 0, 0, .3); }
+.postit h2 { font-size: 1.05rem; margin-bottom: 8px; }
+.postit p { font-size: .9rem; }
+.postit.yellow { background: var(--yellow); }
+.postit.pink { background: var(--pink); }
+.postit.blue { background: var(--blue); }
+.postit.green { background: var(--green); }
+.postit.lilac { background: var(--lilac); }
+.stars { list-style: none; font-size: .88rem; }
+.stars li { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; }
+.stars i { font-style: normal; color: var(--accent); letter-spacing: 2px; font-size: .75rem; white-space: nowrap; }
+
+.doodle { font-family: var(--serif); font-style: italic; text-align: center; font-size: 1.15rem; color: var(--navy); margin-top: 30px; padding-top: 22px; border-top: 1px solid var(--line); }
+
+/* Telefon */
+@media (max-width: 820px) {
+  .layout { grid-template-columns: 1fr; }
+  .notes { display: grid; grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 560px) {
+  .notebook { padding: 0 10px; }
+  .page { padding: 28px 18px 28px 44px; }
+  .head { flex-direction: column; align-items: flex-start; gap: 22px; }
+  .notes { grid-template-columns: 1fr; }
+}
+
+@media print {
+  @page { size: A4; margin: 10mm; }
+  html, body { background: #fff; padding: 0; font-size: 12px; }
+  .topbar { display: none; }
+  .notebook { padding: 0; max-width: none; }
+  .page { box-shadow: none; border: 0; padding: 20px 22px 20px 40px; }
+  .layout { grid-template-columns: 1fr 62mm; gap: 22px; }
+  .postit, section { break-inside: avoid; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}
